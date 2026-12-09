@@ -1,0 +1,232 @@
+
+/* =================================
+   CAMPUSX - DSATM INSPIRED THEME
+================================= */
+
+:root {
+  --campus-blue: #153D56;
+  --terracotta: #B96545;
+  --warm-ivory: #F4F1E9;
+  --glass-blue: #3985A8;
+  --campus-green: #547A58;
+  --pavement-beige: #D6B89A;
+
+  --text-primary: #243746;
+  --text-secondary: #647785;
+  --card-white: #FFFFFF;
+  --soft-border: #E6E1D8;
+}
+
+/* MAIN PAGE */
+
+body {
+  background: var(--warm-ivory);
+  color: var(--text-primary);
+}
+
+/* NAVBAR */
+
+.topbar {
+  background: var(--campus-blue);
+}
+
+.brand-icon {
+  background: var(--terracotta);
+  color: white;
+}
+
+.top-nav a:hover {
+  color: var(--terracotta);
+}
+
+.top-nav a::after {
+  background: var(--terracotta);
+}
+
+/* WELCOME SECTION */
+
+.welcome-section {
+  background: var(--campus-blue);
+}
+
+.welcome-section .eyebrow {
+  color: #E58A67;
+}
+
+.welcome-section h2 {
+  color: #FFFFFF;
+}
+
+/* WELCOME BUTTON */
+
+.explore-button {
+  background: var(--terracotta);
+  color: white;
+}
+
+.explore-button:hover {
+  box-shadow: 0 9px 22px #153D5630;
+}
+
+/* CAMPUS 3D SECTION */
+
+.campus-view-section {
+  background: #EAEDE6;
+}
+
+.campus-view-heading h2 {
+  color: var(--campus-blue);
+}
+
+.campus-view-heading p:last-child {
+  color: #647785;
+}
+
+/* DIRECTORY PANELS */
+
+.directory-panel,
+.details-panel {
+  background: var(--card-white);
+  border-color: var(--soft-border);
+  color: var(--text-primary);
+}
+
+/* DIRECTORY HEADINGS - CONTRAST FIX */
+
+.section-heading h2,
+.details-panel h2,
+.empty-details h2 {
+  color: #243746 !important;
+  opacity: 1;
+}
+
+.section-heading .eyebrow,
+.details-panel > .eyebrow {
+  color: var(--terracotta);
+}
+
+.building-count {
+  color: #647785;
+}
+
+/* SEARCH - CONTRAST FIX */
+
+.search-input {
+  background: #FAF8F3;
+  border-color: var(--soft-border);
+  color: #243746 !important;
+  caret-color: var(--campus-blue);
+}
+
+.search-input::placeholder {
+  color: #71808A !important;
+  opacity: 1;
+}
+
+.search-input:focus {
+  border-color: var(--glass-blue);
+  box-shadow: 0 0 0 3px #3985A818;
+}
+
+/* BUILDING CARDS */
+
+.building-item {
+  color: #243746;
+  background: #FFFFFF;
+}
+
+.building-item:hover {
+  border-color: var(--glass-blue);
+  background: #F0F6F6;
+}
+
+.building-item.selected {
+  border-color: var(--terracotta);
+  background: #FBF0EB;
+  box-shadow: inset 3px 0 0 var(--terracotta);
+}
+
+.building-item-text strong {
+  color: #243746;
+}
+
+.building-item-text small {
+  color: #647785;
+}
+
+.building-symbol,
+.detail-symbol {
+  background: #EAF1EE;
+  color: var(--glass-blue);
+}
+
+.building-arrow {
+  color: var(--terracotta);
+}
+
+/* INFORMATION PANEL */
+
+.category-tag {
+  background: #F8EAE4;
+  color: #984C35;
+}
+
+.facility-tag {
+  background: #EDF2E9;
+  color: #3F6744;
+}
+
+.detail-description,
+.detail-section p {
+  color: #526675;
+}
+
+.detail-section h3 {
+  color: #243746;
+}
+
+.detail-section {
+  border-color: var(--soft-border);
+}
+
+/* EMPTY DIRECTORY STATE */
+
+.empty-details h2 {
+  color: #243746;
+}
+
+.empty-details p,
+.empty-message {
+  color: #647785;
+}
+
+/* CLEAR SELECTION */
+
+.clear-button {
+  color: var(--campus-blue);
+  border-color: var(--soft-border);
+}
+
+.clear-button:hover {
+  background: var(--terracotta);
+  border-color: var(--terracotta);
+  color: white;
+}
+
+/* FOOTER */
+
+footer {
+  background: var(--campus-blue);
+  color: #E9EDE9;
+}
+
+/* CAMPUS PHOTO */
+
+.campus-photo-card {
+  border-color: rgba(244, 241, 233, 0.65);
+}
+
+.campus-photo-card .art-label {
+  background: var(--pavement-beige);
+  color: var(--campus-blue);
+}
